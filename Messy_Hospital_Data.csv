@@ -1,0 +1,106 @@
+Patient_ID,Name,Gender,Age,Diagnosis,Admission_Date,Discharge_Date,Bill_Amount,Insurance
+P1094,Frank,F,60,,2021-05-10,2021-05-15,2000,N
+P1015,Frank,F,55,Unknown,"May 10, 2021",,2500,
+P1030,Frank,Male,30,Flu,10/05/2021,2021-05-15,3000,
+P1017,Bob,M,55,,10/05/2021,,2000,N
+P1081,Frank,M,forty,,10/05/2021,"May 15, 2021",,Y
+P1086,Bob,,30,Diabetes,2021/05/10,,3000,N
+P1069,Frank,F,30,Diabetes,2021-05-10,15/05/2021,,Yes
+P1048,Bob,Male,forty,flu,2021/05/10,15/05/2021,3000,N
+P1020,Charlie,,45,Flu,"May 10, 2021","May 15, 2021",,No
+P1045,Bob,F,45,Diabetes,2021-05-10,2021-05-15,three thousand,
+P1066,Alice,,45,Covid,10/05/2021,2021/05/15,2500,
+P1083,Bob,Female,45,Diabetes,10/05/2021,,5000,
+P1054,Frank,Male,45,Diabetes,10/05/2021,"May 15, 2021",three thousand,Y
+P1078,Alice,,60,flu,2021/05/10,15/05/2021,5000,Y
+P1098,Alice,M,forty,Diabetes,,2021/05/15,2500,yes
+P1037,Eve,Female,55,flu,,2021/05/15,5000,
+P1056,Eve,F,forty,Covid,10/05/2021,"May 15, 2021",3000,Y
+P1088,Eve,M,55,,,"May 15, 2021",2500,
+P1082,Alice,Male,,Diabetes,2021/05/10,2021-05-15,2500,No
+P1068,Charlie,F,30,flu,"May 10, 2021","May 15, 2021",three thousand,yes
+P1025,Daisy,Female,,flu,2021/05/10,2021/05/15,3000,Y
+P1016,Frank,M,55,Unknown,2021-05-10,"May 15, 2021",three thousand,yes
+P1090,Daisy,M,,Unknown,10/05/2021,2021/05/15,2000,No
+P1092,Bob,Male,30,flu,"May 10, 2021",2021-05-15,2000,yes
+P1065,Daisy,Female,forty,,,15/05/2021,,N
+P1060,Eve,Female,60,Unknown,"May 10, 2021","May 15, 2021",3000,yes
+P1084,Eve,Female,,Diabetes,"May 10, 2021",15/05/2021,2500,No
+P1067,Frank,F,45,,10/05/2021,"May 15, 2021",three thousand,N
+P1023,Daisy,Male,forty,Covid,2021-05-10,,three thousand,yes
+P1093,Eve,F,,Covid,"May 10, 2021",2021/05/15,3000,N
+P1009,Daisy,F,45,Covid,2021-05-10,2021/05/15,,Y
+P1018,Bob,Female,forty,Unknown,2021/05/10,,,Y
+P1055,Daisy,,60,Unknown,,2021-05-15,,Y
+P1075,Charlie,Female,45,Covid,,2021-05-15,,Yes
+P1039,Charlie,F,60,Diabetes,"May 10, 2021",15/05/2021,,yes
+P1045,Bob,F,45,Diabetes,2021-05-10,2021-05-15,three thousand,
+P1053,Charlie,,45,Unknown,,15/05/2021,3000,Y
+P1044,Bob,M,,Covid,"May 10, 2021","May 15, 2021",,N
+P1063,Alice,,55,Diabetes,2021-05-10,2021-05-15,,No
+P1076,Alice,Male,60,Covid,"May 10, 2021",2021/05/15,5000,Yes
+P1079,Alice,Male,,Flu,10/05/2021,"May 15, 2021",2000,No
+P1091,Alice,,30,Unknown,2021-05-10,2021/05/15,3000,yes
+P1038,Eve,,45,flu,,15/05/2021,5000,Y
+P1024,Alice,Female,60,flu,"May 10, 2021",2021/05/15,,
+P1059,Eve,M,30,Flu,,2021/05/15,2500,No
+P1010,Daisy,M,,Diabetes,2021/05/10,2021/05/15,three thousand,N
+P1029,Charlie,F,45,,,2021-05-15,2500,Y
+P1019,Alice,F,45,Unknown,,15/05/2021,three thousand,No
+P1049,Daisy,M,55,,2021/05/10,,5000,Y
+P1085,Bob,F,forty,,10/05/2021,,3000,N
+P1070,Bob,Male,,,"May 10, 2021",2021/05/15,three thousand,yes
+P1057,Bob,F,,Unknown,"May 10, 2021",2021-05-15,2000,Yes
+P1005,Alice,Male,60,Flu,"May 10, 2021",,2000,Y
+P1052,Eve,Female,60,Diabetes,"May 10, 2021",15/05/2021,2500,Yes
+P1044,Bob,M,,Covid,"May 10, 2021","May 15, 2021",,N
+P1073,Alice,,45,,10/05/2021,15/05/2021,5000,Y
+P1001,Frank,Female,forty,Flu,,2021-05-15,3000,N
+P1097,Eve,F,55,,10/05/2021,2021/05/15,,Y
+P1021,Charlie,Male,30,flu,10/05/2021,2021/05/15,2000,Y
+P1095,Eve,,55,,2021/05/10,2021/05/15,3000,Y
+P1058,Eve,M,30,Flu,10/05/2021,,3000,
+P1096,Bob,Female,55,flu,,15/05/2021,three thousand,N
+P1031,Frank,Male,forty,Flu,10/05/2021,2021-05-15,5000,Y
+P1012,Frank,Female,60,Unknown,"May 10, 2021",2021-05-15,3000,yes
+P1035,Bob,M,,Flu,2021-05-10,2021-05-15,2000,N
+P1028,Alice,Female,60,flu,10/05/2021,2021/05/15,2000,Y
+P1042,Charlie,,forty,,"May 10, 2021",,2500,
+P1074,Charlie,Male,45,Diabetes,2021-05-10,"May 15, 2021",,
+P1089,Frank,Female,30,Flu,10/05/2021,2021-05-15,5000,yes
+P1003,Charlie,,45,,2021/05/10,"May 15, 2021",2000,N
+P1051,Daisy,Male,,flu,"May 10, 2021",2021-05-15,2000,
+P1062,Frank,F,30,flu,"May 10, 2021",,,Y
+P1050,Daisy,F,forty,flu,,2021/05/15,,No
+P1041,Alice,Male,55,Flu,2021/05/10,2021-05-15,,Yes
+P1014,Daisy,Male,,flu,"May 10, 2021",2021-05-15,,Yes
+P1008,Charlie,Female,60,Covid,,2021/05/15,5000,No
+P1026,Charlie,F,30,,"May 10, 2021",15/05/2021,,No
+P1013,Alice,,55,,2021-05-10,15/05/2021,2000,yes
+P1099,Alice,,,Flu,10/05/2021,"May 15, 2021",5000,N
+P1000,Charlie,Female,forty,Diabetes,2021/05/10,2021/05/15,3000,No
+P1002,Bob,M,,,"May 10, 2021",2021-05-15,three thousand,yes
+P1077,Frank,M,,Unknown,"May 10, 2021",15/05/2021,3000,
+P1046,Frank,M,,Covid,2021/05/10,,three thousand,yes
+P1064,Charlie,Female,,Unknown,,"May 15, 2021",2500,
+P1053,Charlie,,45,Unknown,,15/05/2021,3000,Y
+P1043,Frank,Female,60,Flu,,2021/05/15,three thousand,Y
+P1036,Eve,F,55,Covid,,15/05/2021,three thousand,Y
+P1087,Alice,Female,forty,Unknown,"May 10, 2021",2021-05-15,5000,Yes
+P1061,Eve,,forty,Unknown,2021/05/10,"May 15, 2021",2000,N
+P1022,Frank,M,45,Unknown,10/05/2021,2021-05-15,,N
+P1047,Charlie,M,30,Unknown,"May 10, 2021","May 15, 2021",2000,No
+P1083,Bob,Female,45,Diabetes,10/05/2021,,5000,
+P1033,Charlie,Male,45,Diabetes,"May 10, 2021",2021/05/15,2000,
+P1011,Alice,M,,Flu,2021-05-10,2021/05/15,2000,yes
+P1071,Charlie,,60,Covid,2021/05/10,2021-05-15,5000,Yes
+P1072,Bob,M,55,Flu,"May 10, 2021",2021-05-15,three thousand,
+P1006,Charlie,M,,Covid,2021-05-10,2021-05-15,2500,
+P1027,Daisy,F,forty,Diabetes,"May 10, 2021",15/05/2021,,Y
+P1040,Alice,M,forty,Flu,"May 10, 2021",2021/05/15,5000,
+P1004,Eve,,55,flu,"May 10, 2021",15/05/2021,2000,No
+P1032,Daisy,Male,45,Flu,"May 10, 2021",2021-05-15,5000,No
+P1070,Bob,Male,,,"May 10, 2021",2021/05/15,three thousand,yes
+P1034,Daisy,Female,45,,2021-05-10,2021-05-15,three thousand,N
+P1007,Frank,Male,30,flu,,,3000,yes
+P1080,Eve,,45,Flu,10/05/2021,2021/05/15,three thousand,N
